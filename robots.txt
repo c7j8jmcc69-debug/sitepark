@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://c7j8jmcc69-debug.github.io/sitepark/sitemap.xml

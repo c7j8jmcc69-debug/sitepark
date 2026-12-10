@@ -1,0 +1,1628 @@
+{
+ "schema": 1,
+ "checked": "2026-12-10",
+ "authorities": [
+  {
+   "slug": "barking-and-dagenham",
+   "borough": "Barking and Dagenham",
+   "sample": "Longbridge Road, Barking IG11",
+   "has": true,
+   "name": "Business / Trade Permit (CPZ) and Boroughwide Business / Trade Permit",
+   "officialName": "Business / Trade Permit and Boroughwide Business / Trade Permit",
+   "prices": [
+    "£3.60 for 4 hours",
+    "£6.10 a day",
+    "£600 a year"
+   ],
+   "varies": null,
+   "costOptions": [
+    {
+     "days": 1,
+     "price": 6.1
+    },
+    {
+     "days": 365,
+     "price": 600.0
+    }
+   ],
+   "who": "local",
+   "whoText": "Only for businesses based in the borough",
+   "valid": "Two versions.",
+   "rules": "CPZ version: not valid in pay and display bays.",
+   "lead": "Allow 5 working days for requests to be processed (longer if further checks are needed).",
+   "leadWorkingDays": 5,
+   "estimateIsMinimum": false,
+   "format": "virtual",
+   "buyUrl": "https://permits.paysmarti.co.uk/acct/lbbd",
+   "infoUrl": "https://www.lbbd.gov.uk/parking/parking-permits/business-and-trade-parking-permits",
+   "finderUrl": "https://barking-dagenham.traffweb.app/",
+   "provider": "other",
+   "alts": [
+    {
+     "label": "Waiver",
+     "text": "Parking waiver/dispensation to park in resident or shared-use bays for things like building works, removals or weddings.",
+     "url": "https://www.lbbd.gov.uk/parking/parking-permits/parking-waivers-and-dispensations"
+    },
+    {
+     "label": "Customer's visitor permits",
+     "text": "Residents in the CPZ can buy virtual visitor permits for the tradesperson's vehicle: £1.40 for 4 hours, £3.70 for a day.",
+     "url": "https://www.lbbd.gov.uk/parking/parking-permits/apply-visitor-parking"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Prices table lists bay suspension/dispensation in a specified location at £154.80 daily and £463.60 weekly.",
+     "url": "https://www.lbbd.gov.uk/parking/parking-permits/parking-permit-prices"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "lbbd.gov.uk"
+  },
+  {
+   "slug": "barnet",
+   "borough": "Barnet",
+   "sample": "Ballards Lane, Finchley N3",
+   "has": true,
+   "name": "Builder's parking permit",
+   "officialName": "Builder's parking permit",
+   "prices": [
+    "£50.44 to £100.33 a month",
+    "£409.47 to £817.87 a year"
+   ],
+   "varies": null,
+   "costOptions": [
+    {
+     "days": 30,
+     "price": 50.44
+    },
+    {
+     "days": 365,
+     "price": 409.47
+    }
+   ],
+   "who": "you",
+   "whoText": "You buy it",
+   "valid": "Valid only in the CPZ with the same zone letter(s) as the permit (shown on the time plate), and only while carrying out building works at the residential or business…",
+   "rules": "Only in Resident Permit Holders Only and Permit Holders Only parking places during controlled hours, in the zone on the permit.",
+   "lead": "Approval time not stated (documents are checked).",
+   "leadWorkingDays": 5,
+   "estimateIsMinimum": true,
+   "format": "both",
+   "buyUrl": "https://secure.mipermit.com/barnet/application/home.aspx",
+   "infoUrl": "https://www.barnet.gov.uk/parking/parking-permits/apply-or-renew-parking-permits/builders-parking-permits",
+   "finderUrl": "https://barnet.traffweb.app/",
+   "provider": "MiPermit",
+   "alts": [
+    {
+     "label": "Other option",
+     "text": "Contractor parking permit: for contractors who frequently work borough-wide with a business need to park in CPZs.",
+     "url": "https://www.barnet.gov.uk/parking/parking-permits/apply-or-renew-parking-permits/contractor-parking-permit"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Parking bay suspension (for building works, scaffolding, skips etc.): £69.63 per bay (5 m) per day plus a non-refundable £171.39 admin fee per successful application.",
+     "url": "https://www.barnet.gov.uk/suspendbay"
+    },
+    {
+     "label": "Dispensation",
+     "text": "Parking dispensation (park where you normally can't, e.g. a yellow line): £51.90 per vehicle per day, one specific vehicle, apply at least 2 working days ahead,…",
+     "url": "https://www.barnet.gov.uk/suspendbay"
+    }
+   ],
+   "confidence": "high",
+   "checked": "2026-12-10",
+   "source": "barnet.gov.uk"
+  },
+  {
+   "slug": "bexley",
+   "borough": "Bexley",
+   "sample": "Broadway, Bexleyheath DA6",
+   "has": false,
+   "name": null,
+   "officialName": null,
+   "prices": [],
+   "varies": null,
+   "costOptions": [],
+   "who": null,
+   "whoText": null,
+   "valid": null,
+   "rules": null,
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://www.bexley.gov.uk/services/parking-transport-and-streets/parking-permits/apply-parking-permit",
+   "infoUrl": "https://www.bexley.gov.uk/services/parking-transport-and-streets/parking-permits/apply-parking-permit",
+   "finderUrl": "https://www.bexley.gov.uk/services/parking-transport-and-streets/parking-restrictions-bexley/controlled-parking-zones-cpz",
+   "provider": null,
+   "alts": [
+    {
+     "label": "Customer's visitor permits",
+     "text": "The resident buys paper visitor scratch cards: booklet of 10 for £22 (£27 in the Bexleyheath, Sidcup and Welling town centre zones).",
+     "url": "https://www.bexley.gov.uk/services/parking-transport-and-streets/parking-permits/visitor-scratch-cards"
+    },
+    {
+     "label": "Dispensation",
+     "text": "Parking dispensation to park on single or double yellow lines for work needing continuous access to a building, such as loading or unloading goods or materials.",
+     "url": "https://www.bexley.gov.uk/services/parking-transport-and-streets/parking-permits/parking-dispensations-and-suspensions"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Bay suspension via the Bexley permit portal: £50 per bay per day or £150 per bay per week.",
+     "url": "https://www.bexley.gov.uk/services/parking-transport-and-streets/parking-permits/parking-dispensations-and-suspensions"
+    }
+   ],
+   "confidence": "high",
+   "checked": "2026-12-10",
+   "source": "bexley.gov.uk"
+  },
+  {
+   "slug": "brent",
+   "borough": "Brent",
+   "sample": "Willesden Lane, NW6",
+   "has": false,
+   "name": null,
+   "officialName": null,
+   "prices": [],
+   "varies": null,
+   "costOptions": [],
+   "who": null,
+   "whoText": null,
+   "valid": null,
+   "rules": null,
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://www.brent.gov.uk/parking-roads-and-travel/parking/parking-permits",
+   "infoUrl": "https://www.brent.gov.uk/parking-roads-and-travel/parking/parking-permits",
+   "finderUrl": "https://www.brent.gov.uk/parking-roads-and-travel/parking/where-you-can-park/controlled-parking-zones/cpz-map",
+   "provider": null,
+   "alts": [
+    {
+     "label": "Customer's visitor permits",
+     "text": "The resident at the job address buys a virtual visitor parking session on their RingGo account: 2 hours £1.75, 4 hours £3.50, all day £5.25.",
+     "url": "https://www.brent.gov.uk/parking-roads-and-travel/parking/parking-permits/buy-a-visitor-parking-session"
+    },
+    {
+     "label": "Customer's visitor permits",
+     "text": "Annual visitor household permit (resident buys, one per household): paper permit that can be displayed in any vehicle, valid only in resident or shared-use bays on the…",
+     "url": "https://www.brent.gov.uk/parking-roads-and-travel/parking/parking-permits/annual-visitor-household-permit"
+    },
+    {
+     "label": "Dispensation",
+     "text": "Parking dispensation for reasons such as building works: park on a single or double yellow line for a maximum of 4 hours.",
+     "url": "https://www.brent.gov.uk/parking-roads-and-travel/parking/parking-suspensions-and-dispensations"
+    }
+   ],
+   "confidence": "high",
+   "checked": "2026-12-10",
+   "source": "brent.gov.uk"
+  },
+  {
+   "slug": "bromley",
+   "borough": "Bromley",
+   "sample": "Widmore Road, Bromley BR1",
+   "has": false,
+   "name": null,
+   "officialName": null,
+   "prices": [],
+   "varies": null,
+   "costOptions": [],
+   "who": null,
+   "whoText": null,
+   "valid": null,
+   "rules": null,
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://www.bromley.gov.uk/traffic-management/parking-permits-visitors-vouchers",
+   "infoUrl": "https://www.bromley.gov.uk/traffic-management/parking-permits-visitors-vouchers",
+   "finderUrl": null,
+   "provider": null,
+   "alts": [
+    {
+     "label": "Dispensation",
+     "text": "Parking dispensation to park on yellow lines near a specific address when you need continuous access for loading or unloading goods or materials…",
+     "url": "https://www.bromley.gov.uk/parking/parking-dispensationssuspensions"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Parking bay suspension for essential work such as building work: £40 per bay per day plus a £30 admin fee per application.",
+     "url": "https://www.bromley.gov.uk/parking/parking-dispensationssuspensions"
+    },
+    {
+     "label": "Pay to park",
+     "text": "Pay-to-park bays are paid by RingGo only (app, myRingGo.co.uk, phone 020 3046 0010 or text).",
+     "url": "https://www.bromley.gov.uk/parking/RingGo-frequently-asked-questions"
+    }
+   ],
+   "confidence": "high",
+   "checked": "2026-12-10",
+   "source": "bromley.gov.uk"
+  },
+  {
+   "slug": "camden",
+   "borough": "Camden",
+   "sample": "Fortess Road, Kentish Town NW5",
+   "has": true,
+   "name": "Trade permit",
+   "officialName": "Trade permit",
+   "prices": [
+    "£51.86 a day"
+   ],
+   "varies": null,
+   "costOptions": [
+    {
+     "days": 1,
+     "price": 51.86
+    }
+   ],
+   "who": "you",
+   "whoText": "You buy it",
+   "valid": "Valid only in the Controlled Parking Zone (CPZ, codes CA- plus a letter) determined by the Camden address given in the application.",
+   "rules": "Only in resident permit bays (time plate says 'Resident permit holders' or 'Permit holders' with the CA- zone code) from start to end of controlled hours, and on single yellow lines in that CPZ…",
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://contact.camden.gov.uk/",
+   "infoUrl": "https://www.camden.gov.uk/trade-permits",
+   "finderUrl": "https://find.camden.gov.uk/parking.aspx",
+   "provider": "council portal",
+   "alts": [
+    {
+     "label": "Bay suspension",
+     "text": "Parking bay suspension for construction, skips etc.",
+     "url": "https://www.camden.gov.uk/parking-bay-suspensions"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "camden.gov.uk"
+  },
+  {
+   "slug": "city-of-london",
+   "borough": "City of London",
+   "sample": "Cheapside, EC2",
+   "has": false,
+   "name": null,
+   "officialName": null,
+   "prices": [],
+   "varies": null,
+   "costOptions": [],
+   "who": null,
+   "whoText": null,
+   "valid": null,
+   "rules": null,
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://www.cityoflondon.gov.uk/services/parking/parking-suspensions",
+   "infoUrl": "https://www.cityoflondon.gov.uk/services/parking/parking-suspensions",
+   "finderUrl": "https://www.mapping.cityoflondon.gov.uk/geocortex/mapping/?viewer=compass&runworkflowbyid=Switch_layer_themes&LayerTheme=Show%20the%20Pay%20And%20Display%20Bays%20layers",
+   "provider": null,
+   "alts": [
+    {
+     "label": "Pay to park",
+     "text": "Pay by RingGo in payment bays, Mon-Fri 8am-7pm, maximum stay 4 hours, no return to the same parking place within 1 hour.",
+     "url": "https://www.cityoflondon.gov.uk/services/parking/on-street-parking"
+    },
+    {
+     "label": "Dispensation",
+     "text": "Parking dispensation lets a vehicle stand on a single yellow line (double yellow in special cases) to load/unload goods or materials longer than the 40-minute limit, as…",
+     "url": "https://www.cityoflondon.gov.uk/assets/Services-Environment/charges-for-activities-on-the-highway-April-2026.pdf"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Parking bay suspension: pay & display or residential bay £485 first bay, £39 each additional bay, plus £51 per bay per day (from 1 April 2026).",
+     "url": "https://www.cityoflondon.gov.uk/services/parking/parking-suspensions"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "cityoflondon.gov.uk"
+  },
+  {
+   "slug": "croydon",
+   "borough": "Croydon",
+   "sample": "Brigstock Road, Thornton Heath CR7",
+   "has": false,
+   "name": null,
+   "officialName": null,
+   "prices": [],
+   "varies": null,
+   "costOptions": [],
+   "who": null,
+   "whoText": null,
+   "valid": null,
+   "rules": null,
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://www.croydon.gov.uk/parking-streets-and-transport/parking/parking-permits",
+   "infoUrl": "https://www.croydon.gov.uk/parking-streets-and-transport/parking/parking-permits",
+   "finderUrl": "https://www.croydon.gov.uk/parking/parking-restrictions/list-controlled-parking-zones",
+   "provider": null,
+   "alts": [
+    {
+     "label": "Dispensation",
+     "text": "Dispensation to park on yellow lines while doing building work at an address.",
+     "url": "https://www.croydon.gov.uk/parking/parking-restrictions/how-get-parking-restrictions-suspended"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Parking bay suspension.",
+     "url": "https://www.croydon.gov.uk/parking/parking-restrictions/how-get-parking-restrictions-suspended"
+    },
+    {
+     "label": "Pay to park",
+     "text": "Pay with RingGo (app, website, phone 0203 046 0010 or PayPoint) in paid bays in all CPZs.",
+     "url": "https://www.croydon.gov.uk/parking/parking-restrictions"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "croydon.gov.uk"
+  },
+  {
+   "slug": "ealing",
+   "borough": "Ealing",
+   "sample": "Northfield Avenue, W13",
+   "has": true,
+   "name": "Business trader parking permit (3, 6 or 12 months); for shorter jobs, Temporary permit for builders or contractors (up to 2 weeks)",
+   "officialName": "Business trader parking permit; for shorter jobs, Temporary permit for builders or contractors",
+   "prices": [
+    "£15.55 a day",
+    "£181.65 for 3 months",
+    "£337.35 for 6 months"
+   ],
+   "varies": null,
+   "costOptions": [
+    {
+     "days": 1,
+     "price": 15.55
+    },
+    {
+     "days": 91,
+     "price": 181.65
+    },
+    {
+     "days": 182,
+     "price": 337.35
+    },
+    {
+     "days": 365,
+     "price": 622.8
+    }
+   ],
+   "who": "either",
+   "whoText": "You or your customer can buy it",
+   "valid": "The permit pages say the permit lets you park in 'the controlled parking zone' where the work is, but do not name zones.",
+   "rules": "Park in residents' permit bays in the zone only.",
+   "lead": "Permit reference is confirmed in My Account within 10 working days.",
+   "leadWorkingDays": 10,
+   "estimateIsMinimum": false,
+   "format": "virtual",
+   "buyUrl": "https://myaccount.ealing.gov.uk/createnewcase/?processname=Request%20it&parentServiceId=ce8edab0-5b48-ec11-8c62-00224800a5c9&processid=862890005&subprocessid=ca8d5754-d630-ec11-b6e6-002248008d5c&processname=Parking",
+   "infoUrl": "https://www.ealing.gov.uk/info/201291/business_traders_parking_permits",
+   "finderUrl": "https://www.ealing.gov.uk/info/201333/controlled_parking_zone_cpz",
+   "provider": "council portal",
+   "alts": [
+    {
+     "label": "Other option",
+     "text": "Paper service vouchers for businesses that visit properties across the borough: £27 per book of 10 one-hour vouchers, up to 20 books per application, valid in CPZs…",
+     "url": "https://www.ealing.gov.uk/info/201179/parking_permits/2973/paper_service_vouchers"
+    },
+    {
+     "label": "Dispensation",
+     "text": "One-day builder/contractor permit through PayByPhone (the council links it as the option for a single day).",
+     "url": "https://www.ealing.gov.uk/info/201179/parking_permits/1498/temporary_permit_for_builders_or_contractors"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Parking bay suspension (anyone can apply): £40.45 per bay per day if applied for at least 7 working days ahead, £51.90 per bay per day if at least 3 working days ahead.",
+     "url": "https://www.ealing.gov.uk/info/201178/parking/1495/parking_suspension/2"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "ealing.gov.uk"
+  },
+  {
+   "slug": "enfield",
+   "borough": "Enfield",
+   "sample": "Green Lanes, Palmers Green N13",
+   "has": false,
+   "name": null,
+   "officialName": null,
+   "prices": [],
+   "varies": null,
+   "costOptions": [],
+   "who": null,
+   "whoText": null,
+   "valid": null,
+   "rules": null,
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://www.enfield.gov.uk/services/parking/parking-permits-rb",
+   "infoUrl": "https://www.enfield.gov.uk/services/parking/parking-permits-rb",
+   "finderUrl": "https://www.enfield.gov.uk/services/parking/controlled-parking-zones",
+   "provider": null,
+   "alts": [
+    {
+     "label": "Dispensation",
+     "text": "Temporary dispensation, which the council says may be needed for building works: £10 per vehicle for one week.",
+     "url": "https://www.enfield.gov.uk/services/parking/parking-suspensions"
+    },
+    {
+     "label": "Customer's visitor permits",
+     "text": "The resident at the job address can buy paper scratch-card visitor vouchers: book of 10 for 1-to-4 hour zones £10.50.",
+     "url": "https://www.enfield.gov.uk/services/parking/parking-permits-rb#visitor-vouchers"
+    },
+    {
+     "label": "Pay to park",
+     "text": "On-street pay to park bays: maximum stay 2 hours (4 hours near North Middlesex Hospital).",
+     "url": "https://www.enfield.gov.uk/services/parking/pay-to-park-on-street"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "enfield.gov.uk"
+  },
+  {
+   "slug": "greenwich",
+   "borough": "Greenwich",
+   "sample": "Trafalgar Road, Greenwich SE10",
+   "has": true,
+   "name": "Tradesperson parking permit",
+   "officialName": "Tradesperson parking permit",
+   "prices": [
+    "£31.10 a week"
+   ],
+   "varies": null,
+   "costOptions": [
+    {
+     "days": 7,
+     "price": 31.1
+    }
+   ],
+   "who": "customer",
+   "whoText": "Your customer has to buy it",
+   "valid": "Bought for the property's CPZ.",
+   "rules": "General CPZ permit terms: valid only in the CPZ issued for, in bays signed for permit holders.",
+   "lead": "Can be applied for up to 30 days before it is needed.",
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": "virtual",
+   "buyUrl": "https://permits.paysmarti.co.uk/login/royalgreenwich/?wtrealm=https://permits.paysmarti.co.uk/login/royalgreenwich/&wa=wsignin1.0&wreply=acct",
+   "infoUrl": "https://www.royalgreenwich.gov.uk/parking-transport-and-streets/apply-controlled-parking-zone-cpz-parking-permit/apply-tradesperson",
+   "finderUrl": "https://www.royalgreenwich.gov.uk/parking-transport-and-streets/check-if-you-need-parking-permit-or-update-your-details/check-if-you",
+   "provider": "council portal",
+   "alts": [
+    {
+     "label": "Dispensation",
+     "text": "Virtual parking dispensation to park on a yellow line, for example to carry out work on a property: £34.30 per day…",
+     "url": "https://www.royalgreenwich.gov.uk/parking-transport-and-streets/apply-park-your-property-or-restricted-place/apply-park-yellow-line"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Parking bay suspension (any bay type): £66.40 per bay per day plus a £66.40 non-refundable admin fee.",
+     "url": "https://www.royalgreenwich.gov.uk/parking-transport-and-streets/apply-park-your-property-or-restricted-place/apply-suspend-parking"
+    },
+    {
+     "label": "Customer's visitor permits",
+     "text": "Residents or businesses in a CPZ can buy virtual visitor vouchers (4-hour or full-day, depending on the CPZ; up to 200 in 12 months).",
+     "url": "https://www.royalgreenwich.gov.uk/parking-transport-and-streets/apply-controlled-parking-zone-cpz-parking-permit/apply-visitor"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "royalgreenwich.gov.uk"
+  },
+  {
+   "slug": "hackney",
+   "borough": "Hackney",
+   "sample": "Amhurst Road, Hackney E8",
+   "has": false,
+   "name": null,
+   "officialName": null,
+   "prices": [],
+   "varies": null,
+   "costOptions": [],
+   "who": null,
+   "whoText": null,
+   "valid": null,
+   "rules": null,
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://permits.hackney.gov.uk/",
+   "infoUrl": "https://www.hackney.gov.uk/parking-streets-and-transport/where-park/parking-bay-suspensions-and-dispensations",
+   "finderUrl": "https://hackney.gov.uk/parking-streets-and-transport/where-park/parking-zones",
+   "provider": "council portal",
+   "alts": [
+    {
+     "label": "Dispensation",
+     "text": "Parking dispensation for building or repair work: £26 per 5m car space per day (2026-27 price list, prices from 27 April 2026).",
+     "url": "https://www.hackney.gov.uk/parking-streets-and-transport/where-park/parking-bay-suspensions-and-dispensations/apply-parking-dispensation"
+    },
+    {
+     "label": "Other option",
+     "text": "All-zone visitor vouchers: the council says anyone can park in Hackney with an all-zone e-permit or visitor voucher.",
+     "url": "https://hackney.gov.uk/all-zone-permit"
+    },
+    {
+     "label": "Other option",
+     "text": "All-zone e-permit (12 months, virtual, up to 3 vehicles but one protected at a time): valid in the same bays as the all-zone vouchers, borough-wide.",
+     "url": "https://hackney.gov.uk/all-zone-permit"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "hackney.gov.uk"
+  },
+  {
+   "slug": "hammersmith-and-fulham",
+   "borough": "Hammersmith and Fulham",
+   "sample": "Askew Road, W12",
+   "has": true,
+   "name": "All day trader permit",
+   "officialName": "All day trader permit",
+   "prices": [
+    "£30 a day"
+   ],
+   "varies": null,
+   "costOptions": [
+    {
+     "days": 1,
+     "price": 30.0
+    }
+   ],
+   "who": "you",
+   "whoText": "You buy it",
+   "valid": "One specific location only: a shared-use bay outside or close to the property being worked on, in that property's CPZ.",
+   "rules": "Shared-use bays only, outside or close to the property worked on.",
+   "lead": "None: the council recommends buying it once you have found a parking space.",
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://www.myringgo.co.uk/lbhf/permitapplications/info/100151/ADT",
+   "infoUrl": "https://www.lbhf.gov.uk/parking/parking-permits/business-parking-permits",
+   "finderUrl": "https://www.lbhf.gov.uk/parking/pay-and-display/map-controlled-parking-zones",
+   "provider": "RingGo",
+   "alts": [
+    {
+     "label": "Pay to park",
+     "text": "Pay by RingGo in pay and display or shared-use bays, by vehicle CO2 band: £2.80/hour (bands 1-2) up to £7/hour (band 7), plus £1/hour for diesel.",
+     "url": "https://www.lbhf.gov.uk/parking/pay-and-display/parking-zone-times-and-charges"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Parking bay suspension through the council's suspension portal (suspensions.lbhf.gov.uk).",
+     "url": "https://www.lbhf.gov.uk/parking/suspensions-and-road-closures"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "lbhf.gov.uk"
+  },
+  {
+   "slug": "haringey",
+   "borough": "Haringey",
+   "sample": "Park Road, Crouch End N8",
+   "has": true,
+   "name": "Permission to park permit",
+   "officialName": "Permission to park permit",
+   "prices": [
+    "£30 a day"
+   ],
+   "varies": null,
+   "costOptions": [
+    {
+     "days": 1,
+     "price": 30
+    }
+   ],
+   "who": "you",
+   "whoText": "You buy it",
+   "valid": "Valid only on the one street you choose when buying (enter its street name or postcode), and only if that street is inside a CPZ.",
+   "rules": "Only in resident permit holder bays, resident permit holder shared-use bays (resident permit and pay by phone), permit holder bays and permit holder shared-use bays (permit holder and pay by phone) on the chosen street.",
+   "lead": "No minimum stated.",
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://haringey.tarantopermits.com/Permits/",
+   "infoUrl": "https://haringey.gov.uk/parking/parking-permits/daily-temp/permission-park",
+   "finderUrl": "https://haringey.gov.uk/parking/cpzs/map-haringey-controlled-parking-zones-cpzs",
+   "provider": "council portal",
+   "alts": [
+    {
+     "label": "Pay to park",
+     "text": "Pay by phone with RingGo in on-street pay by phone bays and car parks.",
+     "url": "https://haringey.gov.uk/parking/ringgo-parking-pay-by-phone"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Parking bay suspension: £80 per single car space per day plus a £280 administration fee.",
+     "url": "https://haringey.gov.uk/parking/suspensions-to-parking-bays/apply-a-parking-bay-suspension"
+    },
+    {
+     "label": "Customer's visitor permits",
+     "text": "The resident at the job address can buy visitor permits for you: standard daily £5.80, hourly £1.50 (concessionary £2.90 daily, £0.70 hourly).",
+     "url": "https://haringey.gov.uk/parking/parking-permits/visitors/cost-visitor-parking-permits-refunds"
+    }
+   ],
+   "confidence": "high",
+   "checked": "2026-12-10",
+   "source": "haringey.gov.uk"
+  },
+  {
+   "slug": "harrow",
+   "borough": "Harrow",
+   "sample": "Station Road, Harrow HA1",
+   "has": false,
+   "name": null,
+   "officialName": null,
+   "prices": [],
+   "varies": null,
+   "costOptions": [],
+   "who": null,
+   "whoText": null,
+   "valid": null,
+   "rules": null,
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://www.harrow.gov.uk/parking-permits/parking-suspensions-dispensations",
+   "infoUrl": "https://www.harrow.gov.uk/parking-permits/parking-suspensions-dispensations",
+   "finderUrl": "https://www.harrow.gov.uk/parking-permits/controlled-parking-zones#cpzmap",
+   "provider": null,
+   "alts": [
+    {
+     "label": "Dispensation",
+     "text": "Parking dispensation: lets a vehicle park on a single yellow line during restricted hours inside a CPZ, for jobs such as essential building and plumbing work, window…",
+     "url": "https://www.harrow.gov.uk/parking-permits/parking-suspensions-dispensations"
+    },
+    {
+     "label": "Customer's visitor permits",
+     "text": "The resident at the job address can buy visitor permits (Harrow suggests them for visitors such as a decorator or repair person).",
+     "url": "https://www.harrow.gov.uk/parking-permits/visitors-parking-permits"
+    },
+    {
+     "label": "Pay to park",
+     "text": "On-street pay and display bays: one free hour once per day if you register the session (PayByPhone app, PayPoint or ticket machine), then £1.05 to £3.15 per hour…",
+     "url": "https://www.harrow.gov.uk/parking-permits/council-car-parks-street-parking"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "harrow.gov.uk"
+  },
+  {
+   "slug": "havering",
+   "borough": "Havering",
+   "sample": "Station Lane, Hornchurch RM12",
+   "has": true,
+   "name": "Parking Dispensation Virtual Permit (listed in council fees as 'CPZ Trade person waiver')",
+   "officialName": "Parking Dispensation Virtual Permit",
+   "prices": [
+    "£21.25 (period not stated)"
+   ],
+   "varies": null,
+   "costOptions": [],
+   "who": "you",
+   "whoText": "You buy it",
+   "valid": "Bought for a specific location: choose the nearest CPZ / road and, for single yellow lines or pay and display bays, give the full address in the comments box.",
+   "rules": "Does not reserve a space.",
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": "virtual",
+   "buyUrl": "https://secure.mipermit.com/havering/Application/ProductForeword.aspx?PermitType=WAIVER",
+   "infoUrl": "https://www.havering.gov.uk/parking-permits",
+   "finderUrl": "https://havering-self.achieveservice.com/service/lbh-Parking-Permit-Zones-Lookup",
+   "provider": "MiPermit",
+   "alts": [
+    {
+     "label": "Customer's visitor permits",
+     "text": "Residents can buy virtual visitor permits (£28 per 10; all-day £70 per 10), but the council says not to use visitor permits for trade workers.",
+     "url": "https://www.havering.gov.uk/parking-permits"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Bay suspensions are only for utility and street works companies, not tradespeople.",
+     "url": "https://www.havering.gov.uk/parking-2/parking-bay-suspensions"
+    },
+    {
+     "label": "Pay to park",
+     "text": "On-street pay and display in town centres (Ardleigh Green, Collier Row, Cranham, Elm Park, Gidea Park, Harold Hill, Harold Wood, Rainham, Hornchurch, Upminster):…",
+     "url": "https://democracy.havering.gov.uk/documents/s83100/6%20-%20Appendix%20D%20-%20Final%20Fees%20and%20Charges%202026-27%20-%2016.02.2026.pdf"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "havering.gov.uk"
+  },
+  {
+   "slug": "hillingdon",
+   "borough": "Hillingdon",
+   "sample": "Long Lane, Ickenham UB10",
+   "has": false,
+   "name": null,
+   "officialName": null,
+   "prices": [],
+   "varies": null,
+   "costOptions": [],
+   "who": null,
+   "whoText": null,
+   "valid": null,
+   "rules": null,
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://pre.hillingdon.gov.uk/parking/parking-permits",
+   "infoUrl": "https://pre.hillingdon.gov.uk/parking/parking-permits",
+   "finderUrl": "https://pre.hillingdon.gov.uk/downloads/file/2322/map-of-parking-management-schemes",
+   "provider": null,
+   "alts": [
+    {
+     "label": "Waiver",
+     "text": "Parking waiver: permission to park near a property or load/unload where it is normally restricted.",
+     "url": "https://pre.hillingdon.gov.uk/parking/applying-parking-waiver"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Parking bay suspension (building works are a listed activity): £48.50 per 5 m space per day.",
+     "url": "https://pre.hillingdon.gov.uk/parking/applying-parking-suspension"
+    },
+    {
+     "label": "Customer's visitor permits",
+     "text": "Virtual visitor sessions bought by the resident: first 10 per property free, then £15.60 per 10 all-day sessions, activated against your registration in the resident's…",
+     "url": "https://pre.hillingdon.gov.uk/parking/parking-permits/3"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "pre.hillingdon.gov.uk"
+  },
+  {
+   "slug": "hounslow",
+   "borough": "Hounslow",
+   "sample": "Chiswick High Road, W4",
+   "has": false,
+   "name": null,
+   "officialName": null,
+   "prices": [],
+   "varies": null,
+   "costOptions": [],
+   "who": null,
+   "whoText": null,
+   "valid": null,
+   "rules": null,
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://www.hounslow.gov.uk/parking-permits",
+   "infoUrl": "https://www.hounslow.gov.uk/parking-permits",
+   "finderUrl": "https://hounslow.statmap.co.uk/map/Aurora.svc/run?script=%5CAurora%5CControlled%20Parking%20Zones.AuroraScript%24&nocache=6ac8f701-6b55-5f9e-2c03-28b892250166&resize=always",
+   "provider": null,
+   "alts": [
+    {
+     "label": "Other option",
+     "text": "Temporary resident parking permit, bought by the resident for your vehicle: £46, lasts four weeks (the terms say one month), tied to one registration, valid only in the…",
+     "url": "https://www.hounslow.gov.uk/parking-permits/temporary-resident-parking-permit"
+    },
+    {
+     "label": "Customer's visitor permits",
+     "text": "Visitor permits bought by a CPZ resident: £28.50 per permit of 30 one-hour sessions, up to 10 permits in 12 months.",
+     "url": "https://www.hounslow.gov.uk/parking-permits/visitor-parking-permits"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Parking bay suspension (residents, businesses and utilities; building or maintenance works and skips are listed reasons): on-street £25 for the first space for one day…",
+     "url": "https://www.hounslow.gov.uk/car-parks-spaces/reserve-parking-spaces"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "hounslow.gov.uk"
+  },
+  {
+   "slug": "islington",
+   "borough": "Islington",
+   "sample": "Highbury Hill, N5",
+   "has": true,
+   "name": "Permission to park (tradesperson permit)",
+   "officialName": "Permission to park",
+   "prices": [
+    "£33.30 a day",
+    "£132.40 a week",
+    "£514.75 a month"
+   ],
+   "varies": "vehicle emissions",
+   "costOptions": [
+    {
+     "days": 1,
+     "price": 33.3
+    },
+    {
+     "days": 7,
+     "price": 132.4
+    },
+    {
+     "days": 30,
+     "price": 514.75
+    }
+   ],
+   "who": "either",
+   "whoText": "You or your customer can buy it",
+   "valid": "Each application covers one Controlled Parking Zone, set by the address you will attend.",
+   "rules": "All-day parking in the permit's CPZ in: resident bays, 'permit holders' bays, business bays, pay-by-phone short-stay bays, and shared-use bays.",
+   "lead": "Sessions can be bought up to two days before the session date (RingGo terms).",
+   "leadWorkingDays": null,
+   "estimateIsMinimum": true,
+   "format": null,
+   "buyUrl": "https://www.myringgo.com/islington",
+   "infoUrl": "https://www.islington.gov.uk/parking/parking-permits/permission-to-park",
+   "finderUrl": "https://www.islington.gov.uk/your-area",
+   "provider": "RingGo",
+   "alts": [
+    {
+     "label": "Bay suspension",
+     "text": "Parking bay suspension for construction or maintenance: business rate £320 day 1 (any number of spaces), £83 per space day 2, £88.25 per space per day from day 3…",
+     "url": "https://www.islington.gov.uk/parking/parking-permits/suspend-a-parking-bay"
+    },
+    {
+     "label": "Loading",
+     "text": "Up to 40 minutes loading on yellow lines without loading restrictions and in resident, shared-use and short-stay bays.",
+     "url": "https://www.islington.gov.uk/parking/parking-restrictions/loading-and-unloading"
+    }
+   ],
+   "confidence": "high",
+   "checked": "2026-12-10",
+   "source": "islington.gov.uk"
+  },
+  {
+   "slug": "kensington-and-chelsea",
+   "borough": "Kensington and Chelsea",
+   "sample": "Elgin Crescent, W11",
+   "has": false,
+   "name": null,
+   "officialName": null,
+   "prices": [],
+   "varies": null,
+   "costOptions": [],
+   "who": null,
+   "whoText": null,
+   "valid": null,
+   "rules": null,
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://www.rbkc.gov.uk/parking-permissions/visitor-parking-and-pay-phone/guide-parking",
+   "infoUrl": "https://www.rbkc.gov.uk/parking-permissions/visitor-parking-and-pay-phone/guide-parking",
+   "finderUrl": "https://www.rbkc.gov.uk/media/document/controlled-parking-zone-map-september-2024",
+   "provider": null,
+   "alts": [
+    {
+     "label": "Pay to park",
+     "text": "During controlled hours all visitors (including tradespeople) must park in pay-by-phone bays or off-street car parks.",
+     "url": "https://www.rbkc.gov.uk/parking-permissions/visitor-parking-and-pay-phone/paybyphone"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Bay suspension for building or maintenance work using vans (not cars, people carriers, 4x4s or minibuses).",
+     "url": "https://www.rbkc.gov.uk/parking-permissions/about-parking-suspensions/apply-bay-suspension"
+    },
+    {
+     "label": "Dispensation",
+     "text": "Single yellow line dispensation to load/unload where there are no suitable bays and the vehicle must be very close to the premises (e.g. glaziers, mobile workshops).",
+     "url": "https://www.rbkc.gov.uk/parking-permissions/about-parking-suspensions/yellow-line-dispensations"
+    }
+   ],
+   "confidence": "high",
+   "checked": "2026-12-10",
+   "source": "rbkc.gov.uk"
+  },
+  {
+   "slug": "kingston-upon-thames",
+   "borough": "Kingston upon Thames",
+   "sample": "Richmond Road, Kingston KT2",
+   "has": true,
+   "name": "Contractor parking permit",
+   "officialName": "Contractor parking permit",
+   "prices": [
+    "£48.70 for 3 months"
+   ],
+   "varies": null,
+   "costOptions": [
+    {
+     "days": 91,
+     "price": 48.7
+    }
+   ],
+   "who": "customer",
+   "whoText": "Your customer has to buy it",
+   "valid": "Offered in Controlled Parking Zones A, B, C, G, H, N, R, S, T and V.",
+   "rules": null,
+   "lead": "The permit starts only when you receive an email saying it is active.",
+   "leadWorkingDays": 10,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://kingston.tarantoportal.com/Permits/Account/SignIn",
+   "infoUrl": "https://www.kingston.gov.uk/parking/parking-permits/contractor-permits",
+   "finderUrl": "https://www.kingston.gov.uk/parking/parking-zones",
+   "provider": "other",
+   "alts": [
+    {
+     "label": "Dispensation",
+     "text": "Dispensation to wait on a single yellow line or stay in a bay longer than the maximum stay.",
+     "url": "https://kingston.gov.uk/parking-1/parking-suspensions-dispensations/3"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Bay suspension per 5 m space per day: zones A and A1 (town centre) £61.60 with more than a week's notice, £82.10 with less.",
+     "url": "https://www.kingston.gov.uk/parking/apply-to-suspend-parking-restrictions/suspension"
+    },
+    {
+     "label": "Customer's visitor permits",
+     "text": "Visitor vouchers (anyone can buy; minimum 10 sessions): 67p for 1 hour, £1.80 for 6 hours, £3.60 for 24 hours.",
+     "url": "https://www.kingston.gov.uk/parking/buy-and-activate-visitor-vouchers"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "kingston.gov.uk"
+  },
+  {
+   "slug": "lambeth",
+   "borough": "Lambeth",
+   "sample": "Acre Lane, Brixton SW2",
+   "has": true,
+   "name": "Traders' parking voucher",
+   "officialName": "Traders' parking voucher",
+   "prices": [
+    "£30.69 a day",
+    "£153.41 for 5 days"
+   ],
+   "varies": null,
+   "costOptions": [
+    {
+     "days": 1,
+     "price": 30.69
+    },
+    {
+     "days": 5,
+     "price": 153.41
+    }
+   ],
+   "who": "either",
+   "whoText": "You or your customer can buy it",
+   "valid": "Valid only in the CPZ where the works are being carried out (the zone the vouchers were bought for), in residents' and shared-use bays only.",
+   "rules": "Residents' and shared-use bays only, in the zone bought for.",
+   "lead": "Evidence must be approved before vouchers can be activated: allow up to 10 working days.",
+   "leadWorkingDays": 10,
+   "estimateIsMinimum": false,
+   "format": "virtual",
+   "buyUrl": "https://epermits.lambeth.gov.uk/",
+   "infoUrl": "https://www.lambeth.gov.uk/parking/parking-permits/traders-parking-permit",
+   "finderUrl": "https://streets.appyway.com/lambeth",
+   "provider": "council portal",
+   "alts": [
+    {
+     "label": "Bay suspension",
+     "text": "Parking suspension (2026/27 charges): £98.83 admin fee plus £57.55 per space per day (£34.57 half day; 6+ days add £8.20 per space per day).",
+     "url": "https://suspensions.lambeth.gov.uk/suspensions/control/home"
+    },
+    {
+     "label": "Pay to park",
+     "text": "'Pay for' and shared-use bays: pay with PayByPhone (020 7005 0055 or the app) or cash at a PayPoint using the location code.",
+     "url": "https://www.lambeth.gov.uk/parking/parking-restrictions/where-you-can-park/parking-charges"
+    },
+    {
+     "label": "Loading",
+     "text": "Loading and unloading bays (including red routes) allow up to 20 minutes with constant activity.",
+     "url": "https://www.lambeth.gov.uk/parking/parking-restrictions/where-you-can-park/parking-bays"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "lambeth.gov.uk"
+  },
+  {
+   "slug": "lewisham",
+   "borough": "Lewisham",
+   "sample": "Lewisham Way, SE4",
+   "has": false,
+   "name": null,
+   "officialName": null,
+   "prices": [],
+   "varies": null,
+   "costOptions": [],
+   "who": null,
+   "whoText": null,
+   "valid": null,
+   "rules": null,
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://lewisham.gov.uk/myservices/parking/permits/parking-permits",
+   "infoUrl": "https://lewisham.gov.uk/myservices/parking/permits/parking-permits",
+   "finderUrl": "https://lbl.dynamicmaps.co.uk/MapThatWeb/login.html?user=lewisham",
+   "provider": null,
+   "alts": [
+    {
+     "label": "Customer's visitor permits",
+     "text": "The resident buys digital visitor permits and activates or sends them as e-vouchers to visitors, which the council says includes tradespeople.",
+     "url": "https://lewisham.gov.uk/myservices/parking/permits/visitor-parking-permits"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Temporary parking bay suspension for building works or a skip: £62 admin and contractors' cost per submission, plus £56 per bay per day for pay-to-park or shared-use…",
+     "url": "https://lewisham.nsl-apply.co.uk/"
+    },
+    {
+     "label": "Pay to park",
+     "text": "On-street pay-to-park bays, paid with PayByPhone using the location code on the sign.",
+     "url": "https://lewisham.gov.uk/myservices/parking/changes-to-pay-and-display-parking"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "lewisham.gov.uk"
+  },
+  {
+   "slug": "merton",
+   "borough": "Merton",
+   "sample": "Hartfield Road, Wimbledon SW19",
+   "has": true,
+   "name": "Trade parking permit",
+   "officialName": "Trade parking permit",
+   "prices": [
+    "£52.50 to £57.50 a week",
+    "£160 to £170 a month",
+    "£395 to £435 for 3 months"
+   ],
+   "varies": "vehicle emissions",
+   "costOptions": [
+    {
+     "days": 7,
+     "price": 52.5
+    },
+    {
+     "days": 30,
+     "price": 160.0
+    },
+    {
+     "days": 91,
+     "price": 395.0
+    },
+    {
+     "days": 182,
+     "price": 610.0
+    },
+    {
+     "days": 365,
+     "price": 905.0
+    }
+   ],
+   "who": "you",
+   "whoText": "You buy it",
+   "valid": "One vehicle in any Merton CPZ, in permit holder bays (and shared-use bays at the times on the signs), except a list of excluded streets in Morden and Wimbledon.",
+   "rules": "Not valid in resident-permit-only bays, 'resident permit and pay and display' bays, or disabled bays.",
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": true,
+   "format": "virtual",
+   "buyUrl": "https://parking.merton.gov.uk/Permits/Account/SignIn",
+   "infoUrl": "https://www.merton.gov.uk/streets-parking-transport/parking/permits/trade",
+   "finderUrl": "https://experience.arcgis.com/experience/67105421e7974c849fd8c308c0e59d2e",
+   "provider": "council portal",
+   "alts": [
+    {
+     "label": "Bay suspension",
+     "text": "Bay suspension, requested by a resident living in the CPZ (e.g. for building work): £36.75 admin fee per application (non-refundable), £36.75 per bay for the first day,…",
+     "url": "https://forms.merton.gov.uk/1518"
+    },
+    {
+     "label": "Waiver",
+     "text": "Yellow line waiver (anyone can apply): £36.75 per vehicle per day, plus the £36.75 admin fee.",
+     "url": "https://www.merton.gov.uk/streets-parking-transport/parking/suspensions"
+    },
+    {
+     "label": "Customer's visitor permits",
+     "text": "Residents in a CPZ can book virtual visitor e-permits against a vehicle registration through their permit account.",
+     "url": "https://www.merton.gov.uk/streets-parking-transport/parking/permits/visitor"
+    }
+   ],
+   "confidence": "high",
+   "checked": "2026-12-10",
+   "source": "merton.gov.uk"
+  },
+  {
+   "slug": "newham",
+   "borough": "Newham",
+   "sample": "Romford Road, Forest Gate E7",
+   "has": true,
+   "name": "Trade parking permit",
+   "officialName": "Trade parking permit",
+   "prices": [
+    "£2.53 a day",
+    "£12.65 a week"
+   ],
+   "varies": null,
+   "costOptions": [
+    {
+     "days": 1,
+     "price": 2.53
+    },
+    {
+     "days": 7,
+     "price": 12.65
+    }
+   ],
+   "who": "either",
+   "whoText": "You or your customer can buy it",
+   "valid": "For parking near a property in a Residential Parking Zone (RPZ) while working there.",
+   "rules": "Only in permit holder bays or shared-use bays in the zone assigned to the permit, with the vehicle wholly within the bay.",
+   "lead": "Allow 2 full working days for weekday applications and at least 3 working days for weekend applications.",
+   "leadWorkingDays": 2,
+   "estimateIsMinimum": false,
+   "format": "virtual",
+   "buyUrl": "https://secure.mipermit.com/newham/Application/home.aspx",
+   "infoUrl": "https://www.newham.gov.uk/parking-permits-3/apply-trade-parking-permit",
+   "finderUrl": "https://lbnewham.maps.arcgis.com/apps/webappviewer/index.html?id=6c213298647e4283a537266c72c1d086",
+   "provider": "MiPermit",
+   "alts": [
+    {
+     "label": "Dispensation",
+     "text": "Yellow-line dispensation to wait or load on single or double yellow lines for over 40 minutes during restricted hours, for specific work or loading materials close to…",
+     "url": "https://www.newham.gov.uk/parking-permits/request-park-yellow-lines-parking-dispensation"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Residents can suspend up to three spaces in permit holder or shared-use bays in their RPZ, including for building works.",
+     "url": "https://www.newham.gov.uk/parking-permits/apply-parking-bay-suspensions"
+    },
+    {
+     "label": "Customer's visitor permits",
+     "text": "Residents can buy virtual visitor permits through MiPermit for use in their own RPZ (up to 240 per household per 12 months).",
+     "url": "https://www.newham.gov.uk/parking-permits/apply-visitor-parking-permit"
+    }
+   ],
+   "confidence": "high",
+   "checked": "2026-12-10",
+   "source": "newham.gov.uk"
+  },
+  {
+   "slug": "redbridge",
+   "borough": "Redbridge",
+   "sample": "Cranbrook Road, Ilford IG1",
+   "has": false,
+   "name": null,
+   "officialName": null,
+   "prices": [],
+   "varies": null,
+   "costOptions": [],
+   "who": null,
+   "whoText": null,
+   "valid": null,
+   "rules": null,
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://www.redbridge.gov.uk/parking/visitor-parking-permits/",
+   "infoUrl": "https://www.redbridge.gov.uk/parking/visitor-parking-permits/",
+   "finderUrl": "https://my.redbridge.gov.uk/map/permit-parking-zones",
+   "provider": null,
+   "alts": [
+    {
+     "label": "Customer's visitor permits",
+     "text": "The resident buys paper visitor permits: £17.50 for a pack of 10 one-day permits (rising to £18.50 for applications from 4 January 2027).",
+     "url": "https://www.redbridge.gov.uk/parking/visitor-parking-permits/"
+    },
+    {
+     "label": "Dispensation",
+     "text": "Dispensation to park temporarily on a single yellow line (not double yellow lines or where a loading ban applies), for specific work, loading materials close to the…",
+     "url": "https://www.redbridge.gov.uk/parking/apply-for-parking-dispensation/"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Bay suspension (resident, business or pay and display bays) for building works, skips and similar: £55 per 5m space per day plus £55 admin fee.",
+     "url": "https://www.redbridge.gov.uk/parking/suspend-a-parking-bay/"
+    }
+   ],
+   "confidence": "high",
+   "checked": "2026-12-10",
+   "source": "redbridge.gov.uk"
+  },
+  {
+   "slug": "richmond-upon-thames",
+   "borough": "Richmond upon Thames",
+   "sample": "Sheen Road, Richmond TW9",
+   "has": true,
+   "name": "Trader parking permit (scratchcards or Pay As You Go)",
+   "officialName": "Trader parking permit",
+   "prices": [
+    "£1.80 to £3.55 a session",
+    "£17.65 to £35.30 for 10 scratchcards"
+   ],
+   "varies": "zone",
+   "costOptions": [
+    {
+     "days": 1,
+     "price": 1.8
+    },
+    {
+     "days": 10,
+     "price": 17.65
+    }
+   ],
+   "who": "customer",
+   "whoText": "Your customer has to buy it",
+   "valid": "Issued for the CPZ where the works are.",
+   "rules": "Resident bays only.",
+   "lead": "Scratchcards: posted within 10 working days, or collect from the Civic Centre or a library.",
+   "leadWorkingDays": 10,
+   "estimateIsMinimum": true,
+   "format": "both",
+   "buyUrl": "https://richmond-self.achieveservice.com/service/Apply_for_trader_pre_paid_parking_permits",
+   "infoUrl": "https://www.richmond.gov.uk/services/parking/parking_permits/trader_parking_permit",
+   "finderUrl": "https://www.richmond.gov.uk/services/parking/cpz",
+   "provider": "other",
+   "alts": [
+    {
+     "label": "Dispensation",
+     "text": "Dispensation to park in a bay, car park or (as a 'waiver') on yellow lines during restricted hours: £30.50 admin fee plus £2.20 to £10 per vehicle per day in bays…",
+     "url": "https://www.richmond.gov.uk/parking_dispensations"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Bay suspension (anyone can apply): £160.80 admin fee plus £53.10 (tier 1, e.g. A1, A2, H, M1, Z1), £34.10 (tier 2, e.g. A3, B, C, D, G, L, S) or £13.60…",
+     "url": "https://www.richmond.gov.uk/parking_suspensions"
+    },
+    {
+     "label": "Pay to park",
+     "text": "Some zones have pay and display or pay-by-phone shared use bays (see the zone table).",
+     "url": "https://www.richmond.gov.uk/services/parking/parking_permits/where_to_park"
+    }
+   ],
+   "confidence": "high",
+   "checked": "2026-12-10",
+   "source": "richmond.gov.uk"
+  },
+  {
+   "slug": "southwark",
+   "borough": "Southwark",
+   "sample": "Lordship Lane, SE22",
+   "has": true,
+   "name": "Resident bay trader's permit",
+   "officialName": "Resident bay trader's permit",
+   "prices": [
+    "£40 a day"
+   ],
+   "varies": null,
+   "costOptions": [
+    {
+     "days": 1,
+     "price": 40
+    }
+   ],
+   "who": "unknown",
+   "whoText": "The council doesn't say who can buy it",
+   "valid": null,
+   "rules": null,
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": null,
+   "buyUrl": "https://www.southwark.gov.uk/parking-streets-and-transport/parking/places-park/parking-bay-suspension",
+   "infoUrl": "https://www.southwark.gov.uk/parking-streets-and-transport/parking/places-park/parking-bay-suspension",
+   "finderUrl": "https://geomap.southwark.gov.uk/connect/analyst/mobile/#/main?mapcfg=%2FAnalyst%2FNamedProjects%2FSouthwark%20parking%20map&overlays=Controlled%20Parking%20Zones%20(CPZs)%20-%20outlines",
+   "provider": null,
+   "alts": [
+    {
+     "label": "Bay suspension",
+     "text": "Parking bay suspension for building works, delivery of materials, loading or a skip: £93 non-refundable admin fee plus £53.15 a day for each car space.",
+     "url": "https://suspension.southwarkparking.co.uk/control/home"
+    },
+    {
+     "label": "Dispensation",
+     "text": "Waiting restriction dispensation: £53.15 a day, listed with the suspension charges on the same page.",
+     "url": "https://www.southwark.gov.uk/parking-streets-and-transport/parking/places-park/parking-bay-suspension"
+    },
+    {
+     "label": "Customer's visitor permits",
+     "text": "Residents in a CPZ can buy visitor's permits for the trade vehicle.",
+     "url": "https://www.southwark.gov.uk/parking-streets-and-transport/parking/parking-permits/visitors-parking-permits/virtual-parking"
+    }
+   ],
+   "confidence": "low",
+   "checked": "2026-12-10",
+   "source": "southwark.gov.uk"
+  },
+  {
+   "slug": "sutton",
+   "borough": "Sutton",
+   "sample": "Brighton Road, Sutton SM2",
+   "has": true,
+   "name": "Trader's Permit",
+   "officialName": "Trader's Permit",
+   "prices": [
+    "£240 a year"
+   ],
+   "varies": null,
+   "costOptions": [
+    {
+     "days": 365,
+     "price": 240.0
+    }
+   ],
+   "who": "you",
+   "whoText": "You buy it",
+   "valid": "Any Controlled Parking Zone (CPZ) or Permit Parking Area (PPA) in Sutton, in resident permit bays, shared-use bays or within a PPA, during the zone's controlled hours,…",
+   "rules": "Maximum stay 2 hours.",
+   "lead": null,
+   "leadWorkingDays": null,
+   "estimateIsMinimum": false,
+   "format": "virtual",
+   "buyUrl": "https://sutton.zatpermit.com",
+   "infoUrl": "https://www.sutton.gov.uk/w/trader-s-permit",
+   "finderUrl": "https://www.sutton.gov.uk/streets-transport-and-parking/parking-checker",
+   "provider": "other",
+   "alts": [
+    {
+     "label": "Dispensation",
+     "text": "Parking dispensation to park on a waiting restriction near a specific address, e.g. works needing continuous access to load or unload materials: £39.00 per vehicle per…",
+     "url": "https://www.sutton.gov.uk/w/street-parking-and-enforcement-parking-dispensations-and-suspensions"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Parking bay suspension: £112.00 admin fee plus £40 per bay per day (unrestricted highway £30 per 100 m per day).",
+     "url": "https://www.sutton.gov.uk/w/street-parking-and-enforcement-parking-dispensations-and-suspensions"
+    },
+    {
+     "label": "Customer's visitor permits",
+     "text": "Each household in a permit area gets 50 free hours of visitor vouchers a year and can buy more.",
+     "url": "https://www.sutton.gov.uk/w/types-of-parking-permits"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "sutton.gov.uk"
+  },
+  {
+   "slug": "tower-hamlets",
+   "borough": "Tower Hamlets",
+   "sample": "Roman Road, Bow E3",
+   "has": true,
+   "name": "Contractor parking permit",
+   "officialName": "Contractor parking permit",
+   "prices": [
+    "£128 to £924 for 3 months",
+    "£219 to £1,362 for 6 months",
+    "£405 to £2,200 a year"
+   ],
+   "varies": "vehicle emissions",
+   "costOptions": [
+    {
+     "days": 91,
+     "price": 128
+    },
+    {
+     "days": 182,
+     "price": 219
+    },
+    {
+     "days": 365,
+     "price": 405
+    }
+   ],
+   "who": "you",
+   "whoText": "You buy it",
+   "valid": "Valid on-street during controlled parking times in any zone, in bays signed 'Resident Permit Holders Only', 'Permit Holders Only' or 'Permit Holders or Pay by phone'.",
+   "rules": "Only valid in bays signed 'Resident Permit Holders Only', 'Permit Holders Only' or 'Permit Holders or Pay by phone'.",
+   "lead": "Applications are assessed within 3 working days, but if you start the permit straight away you can park before it is approved.",
+   "leadWorkingDays": 3,
+   "estimateIsMinimum": true,
+   "format": "virtual",
+   "buyUrl": "https://towerhamlets.tarantopermits.com/",
+   "infoUrl": "https://www.towerhamlets.gov.uk/lgnl/transport_and_streets/Parking/parking_permits/Contractor_parking_permit.aspx",
+   "finderUrl": "https://towerhamlets.maps.arcgis.com/apps/instant/basic/index.html?appid=cd7b1685b29b4169a4d4f1cffb799a91",
+   "provider": "council portal",
+   "alts": [
+    {
+     "label": "Bay suspension",
+     "text": "Bay suspension for major construction, building or road works: £200 non-refundable application fee plus £90 per bay per day.",
+     "url": "https://www.towerhamlets.gov.uk/lgnl/transport_and_streets/Parking/parking_suspensions,_dispensat.aspx"
+    },
+    {
+     "label": "Dispensation",
+     "text": "Dispensation to wait or load on a single yellow line (double yellow only in special cases), granted only where no alternative parking is available.",
+     "url": "https://towerhamlets-self.achieveservice.com/service/apply_for_a_parking_dispensation"
+    },
+    {
+     "label": "Customer's visitor permits",
+     "text": "Residents can buy digital one-day visitor vouchers (£3.90 each on the 2026-27 charges page) and activate them with the visitor's registration.",
+     "url": "https://www.towerhamlets.gov.uk/lgnl/transport_and_streets/Parking/parking_permits/Visitor_vouchers.aspx"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "towerhamlets.gov.uk"
+  },
+  {
+   "slug": "waltham-forest",
+   "borough": "Waltham Forest",
+   "sample": "Hoe Street, Walthamstow E17",
+   "has": true,
+   "name": "Resident traders parking permit",
+   "officialName": "Resident traders parking permit",
+   "prices": [
+    "£80 for 7 days",
+    "£230 for 28 days"
+   ],
+   "varies": null,
+   "costOptions": [
+    {
+     "days": 7,
+     "price": 80.0
+    },
+    {
+     "days": 28,
+     "price": 230.0
+    }
+   ],
+   "who": "customer",
+   "whoText": "Your customer has to buy it",
+   "valid": "Single CPZ permit (the council's charges notice lists it as 'single CPZ'), for works at a resident's home in a Waltham Forest CPZ.",
+   "rules": "Valid only in the one CPZ it is issued for.",
+   "lead": "Allow one working day for a response from the parking control office to online requests.",
+   "leadWorkingDays": 1,
+   "estimateIsMinimum": false,
+   "format": "virtual",
+   "buyUrl": "https://secure.mipermit.com/LBWFPERMITS",
+   "infoUrl": "https://www.walthamforest.gov.uk/parking-roads-and-travel/parking-permits-and-suspensions/resident-traders-parking-permit",
+   "finderUrl": "https://www.walthamforest.gov.uk/parking-roads-and-travel/parking-permits-and-suspensions/controlled-parking-zones-cpzs",
+   "provider": "MiPermit",
+   "alts": [
+    {
+     "label": "Customer's visitor permits",
+     "text": "For short jobs: business visitor permits, which contractors, builders and tradesmen working in a CPZ can buy (applicant must be a business or a landlord).",
+     "url": "https://www.walthamforest.gov.uk/parking-roads-and-travel/parking-permits-and-suspensions/business-visitor-parking-permits"
+    },
+    {
+     "label": "Dispensation",
+     "text": "Waiting restriction dispensation to park at a restricted location (yellow line or parking bay) for a set time.",
+     "url": "https://portal.walthamforest.gov.uk/service/Parking_Dispensation"
+    },
+    {
+     "label": "Bay suspension",
+     "text": "Bay suspension to reserve a specific space: £100 per 5-metre bay per day plus a £120 non-refundable application fee.",
+     "url": "https://portal.walthamforest.gov.uk/service/Parking_Suspension"
+    }
+   ],
+   "confidence": "high",
+   "checked": "2026-12-10",
+   "source": "walthamforest.gov.uk"
+  },
+  {
+   "slug": "wandsworth",
+   "borough": "Wandsworth",
+   "sample": "Northcote Road, SW11",
+   "has": true,
+   "name": "Trade parking permit (Virtual Trade Permit / trade scratch card)",
+   "officialName": "Trade parking permit",
+   "prices": [
+    "£3.50 to £10.70 a day",
+    "£21 to £64.80 a week"
+   ],
+   "varies": "zone",
+   "costOptions": [
+    {
+     "days": 1,
+     "price": 3.5
+    },
+    {
+     "days": 7,
+     "price": 21.0
+    }
+   ],
+   "who": "you",
+   "whoText": "You buy it",
+   "valid": "Valid only in the CPZ it was issued for and not in any other Wandsworth CPZ.",
+   "rules": "Not valid in any other CPZ.",
+   "lead": "Buy before the works start.",
+   "leadWorkingDays": 2,
+   "estimateIsMinimum": true,
+   "format": "both",
+   "buyUrl": "https://wandsworth.tarantopermits.com",
+   "infoUrl": "https://www.wandsworth.gov.uk/parking/parking-permits/trade-parking-permits/",
+   "finderUrl": "https://www.wandsworth.gov.uk/parking/parking-zones/find-parking-zones/",
+   "provider": "other",
+   "alts": [
+    {
+     "label": "Bay suspension",
+     "text": "Domestic parking bay suspension: booking fee £82.50 with 10 working days' notice or £93.20 with 7 working days' notice (non-refundable).",
+     "url": "https://www.wandsworth.gov.uk/parking/parking-bays/parking-bay-suspensions/apply-for-a-parking-bay-suspension/"
+    },
+    {
+     "label": "Waiver",
+     "text": "Yellow line waiver (subject to approval): £59.40 per 5 m space per day on the application page.",
+     "url": "https://www.wandsworth.gov.uk/parking/parking-bays/parking-bay-suspensions/parking-bay-suspension-charges/"
+    },
+    {
+     "label": "Pay to park",
+     "text": "In all-day zones, bays are often shared with pay and display.",
+     "url": "https://www.wandsworth.gov.uk/parking/parking-zones/find-parking-zones/"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "source": "wandsworth.gov.uk"
+  },
+  {
+   "slug": "westminster",
+   "borough": "Westminster",
+   "sample": "Elgin Avenue, Maida Vale W9",
+   "has": true,
+   "name": "Trade parking permit (trades permit)",
+   "officialName": "Trade parking permit",
+   "prices": [
+    "£21.60 to £68.30 a day"
+   ],
+   "varies": "zone",
+   "costOptions": [
+    {
+     "days": 1,
+     "price": 21.6
+    }
+   ],
+   "who": "either",
+   "whoText": "You or your customer can buy it",
+   "valid": "Valid only in the parking zone you applied for (the zone where the work takes place).",
+   "rules": "Only in resident, shared-use or paid-for (pay-to-park) bays in the zone on the permit.",
+   "lead": "None required: apply online in advance or on the day.",
+   "leadWorkingDays": null,
+   "estimateIsMinimum": true,
+   "format": "virtual",
+   "buyUrl": "https://permits.westminster.gov.uk/apply/voucher/trade",
+   "infoUrl": "https://www.westminster.gov.uk/parking/trade-parking-businesses/apply-trade-parking-permit",
+   "finderUrl": "https://myringgo.co.uk/parkinglocator/Westminster",
+   "provider": "council portal",
+   "alts": [
+    {
+     "label": "Bay suspension",
+     "text": "Parking bay suspension for building works: 10 working days' notice (£20 admin fee if applied within 10 calendar days and granted).",
+     "url": "https://www.westminster.gov.uk/parking/suspensions-dispensations-skips/parking-bay-suspensions"
+    },
+    {
+     "label": "Dispensation",
+     "text": "Yellow line dispensation for vehicles that must park on a single yellow line close to the premises…",
+     "url": "https://www.westminster.gov.uk/parking/suspensions-dispensations-skips/yellow-line-dispensations"
+    },
+    {
+     "label": "Loading",
+     "text": "Loading with continuous activity: yellow lines (no loading ban) as long as necessary 8.30am-11am, 20 minutes 11am-6.30pm.",
+     "url": "https://www.westminster.gov.uk/parking/trade-parking-businesses/loading-and-unloading"
+    }
+   ],
+   "confidence": "high",
+   "checked": "2026-12-10",
+   "source": "westminster.gov.uk"
+  }
+ ]
+}
