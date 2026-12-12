@@ -16,6 +16,12 @@ a { color: var(--accent); font-weight: 600; }
 .crumb { margin: 0 0 8px; font-size: 15px; }
 .card, .store { background: var(--card); border: 2px solid var(--edge); border-radius: 12px; padding: 16px 20px; margin: 16px 0; }
 .store { border-color: var(--hivis); border-width: 3px; }
+.store p { margin: 10px 0 0; }
+.badge { display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 22px 0 18px; border-radius: 14px; background: #000; color: #fff; border: 1px solid #A6A6A6; text-decoration: none; }
+.badge small { display: block; font-size: 11px; font-weight: 500; line-height: 1; }
+.badge b { display: block; font-size: 21px; line-height: 1.1; letter-spacing: -.01em; }
+.applink { display: flex; gap: 12px; align-items: center; background: var(--card); border: 2px solid var(--edge); border-radius: 12px; padding: 12px 16px; margin: 16px 0; }
+.applink .sign { width: 40px; height: 40px; flex: none; }
 .readout { background: #121212; color: var(--hivis); border-radius: 12px; padding: 16px 20px; margin: 16px 0; }
 .readout b { display: block; font: 900 30px/1.2 ui-rounded, -apple-system, sans-serif; }
 .readout span, .readout .note { display: block; color: #D0D0D0; font-size: 15px; font-weight: 600; margin: 4px 0 0; }
@@ -41,5 +47,5 @@ th { font-size: 14px; color: var(--muted); }
 .mini { display: inline-block; min-width: 26px; margin-right: 8px; padding: 0 4px; border-radius: 5px; font-size: 13px; font-weight: 900; text-align: center; color: #fff; background: var(--blue); }
 .mini.no { background: transparent; color: var(--text); border: 2px solid #D0021B; }
 footer { margin-top: 56px; border-top: 2px solid var(--edge); padding-top: 16px; }
-nav { display: flex; gap: 20px; font-size: 15px; margin: 8px 0; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 15px; margin: 8px 0; }
 @media (max-width: 520px) { .facts { grid-template-columns: 1fr; } .facts dd { margin-bottom: 8px; } h1 { font-size: 29px; } }
