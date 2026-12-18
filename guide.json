@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "checked": "2026-12-10",
+ "revision": 1,
  "authorities": [
   {
    "slug": "barking-and-dagenham",
@@ -1600,7 +1601,7 @@
    "estimateIsMinimum": true,
    "format": "virtual",
    "buyUrl": "https://permits.westminster.gov.uk/apply/voucher/trade",
-   "infoUrl": "https://www.westminster.gov.uk/parking/trade-parking-businesses/apply-trade-parking-permit",
+   "infoUrl": "https://www.westminster.gov.uk/parking/trade-parking-businesses/trade-permit-charges",
    "finderUrl": "https://myringgo.co.uk/parkinglocator/Westminster",
    "provider": "council portal",
    "alts": [
