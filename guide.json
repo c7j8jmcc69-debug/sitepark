@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "checked": "2026-12-10",
- "revision": 1,
+ "revision": 2,
  "authorities": [
   {
    "slug": "barking-and-dagenham",
@@ -55,6 +55,7 @@
      "url": "https://www.lbbd.gov.uk/parking/parking-permits/parking-permit-prices"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "lbbd.gov.uk"
@@ -110,6 +111,7 @@
      "url": "https://www.barnet.gov.uk/suspendbay"
     }
    ],
+   "suspension": true,
    "confidence": "high",
    "checked": "2026-12-10",
    "source": "barnet.gov.uk"
@@ -153,6 +155,7 @@
      "url": "https://www.bexley.gov.uk/services/parking-transport-and-streets/parking-permits/parking-dispensations-and-suspensions"
     }
    ],
+   "suspension": true,
    "confidence": "high",
    "checked": "2026-12-10",
    "source": "bexley.gov.uk"
@@ -196,6 +199,7 @@
      "url": "https://www.brent.gov.uk/parking-roads-and-travel/parking/parking-suspensions-and-dispensations"
     }
    ],
+   "suspension": true,
    "confidence": "high",
    "checked": "2026-12-10",
    "source": "brent.gov.uk"
@@ -239,6 +243,7 @@
      "url": "https://www.bromley.gov.uk/parking/RingGo-frequently-asked-questions"
     }
    ],
+   "suspension": true,
    "confidence": "high",
    "checked": "2026-12-10",
    "source": "bromley.gov.uk"
@@ -279,6 +284,7 @@
      "url": "https://www.camden.gov.uk/parking-bay-suspensions"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "camden.gov.uk"
@@ -322,6 +328,7 @@
      "url": "https://www.cityoflondon.gov.uk/services/parking/parking-suspensions"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "cityoflondon.gov.uk"
@@ -365,6 +372,7 @@
      "url": "https://www.croydon.gov.uk/parking/parking-restrictions"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "croydon.gov.uk"
@@ -429,6 +437,7 @@
      "url": "https://www.ealing.gov.uk/info/201178/parking/1495/parking_suspension/2"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "ealing.gov.uk"
@@ -472,6 +481,7 @@
      "url": "https://www.enfield.gov.uk/services/parking/pay-to-park-on-street"
     }
    ],
+   "suspension": false,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "enfield.gov.uk"
@@ -522,6 +532,7 @@
      "url": "https://www.royalgreenwich.gov.uk/parking-transport-and-streets/apply-controlled-parking-zone-cpz-parking-permit/apply-visitor"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "royalgreenwich.gov.uk"
@@ -565,6 +576,7 @@
      "url": "https://hackney.gov.uk/all-zone-permit"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "hackney.gov.uk"
@@ -610,6 +622,7 @@
      "url": "https://www.lbhf.gov.uk/parking/suspensions-and-road-closures"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "lbhf.gov.uk"
@@ -660,6 +673,7 @@
      "url": "https://haringey.gov.uk/parking/parking-permits/visitors/cost-visitor-parking-permits-refunds"
     }
    ],
+   "suspension": true,
    "confidence": "high",
    "checked": "2026-12-10",
    "source": "haringey.gov.uk"
@@ -703,6 +717,7 @@
      "url": "https://www.harrow.gov.uk/parking-permits/council-car-parks-street-parking"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "harrow.gov.uk"
@@ -748,6 +763,7 @@
      "url": "https://democracy.havering.gov.uk/documents/s83100/6%20-%20Appendix%20D%20-%20Final%20Fees%20and%20Charges%202026-27%20-%2016.02.2026.pdf"
     }
    ],
+   "suspension": false,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "havering.gov.uk"
@@ -791,6 +807,7 @@
      "url": "https://pre.hillingdon.gov.uk/parking/parking-permits/3"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "pre.hillingdon.gov.uk"
@@ -834,6 +851,7 @@
      "url": "https://www.hounslow.gov.uk/car-parks-spaces/reserve-parking-spaces"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "hounslow.gov.uk"
@@ -889,6 +907,7 @@
      "url": "https://www.islington.gov.uk/parking/parking-restrictions/loading-and-unloading"
     }
    ],
+   "suspension": true,
    "confidence": "high",
    "checked": "2026-12-10",
    "source": "islington.gov.uk"
@@ -932,6 +951,7 @@
      "url": "https://www.rbkc.gov.uk/parking-permissions/about-parking-suspensions/yellow-line-dispensations"
     }
    ],
+   "suspension": true,
    "confidence": "high",
    "checked": "2026-12-10",
    "source": "rbkc.gov.uk"
@@ -982,6 +1002,7 @@
      "url": "https://www.kingston.gov.uk/parking/buy-and-activate-visitor-vouchers"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "kingston.gov.uk"
@@ -1037,6 +1058,7 @@
      "url": "https://www.lambeth.gov.uk/parking/parking-restrictions/where-you-can-park/parking-bays"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "lambeth.gov.uk"
@@ -1080,6 +1102,7 @@
      "url": "https://lewisham.gov.uk/myservices/parking/changes-to-pay-and-display-parking"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "lewisham.gov.uk"
@@ -1148,6 +1171,7 @@
      "url": "https://www.merton.gov.uk/streets-parking-transport/parking/permits/visitor"
     }
    ],
+   "suspension": true,
    "confidence": "high",
    "checked": "2026-12-10",
    "source": "merton.gov.uk"
@@ -1203,6 +1227,7 @@
      "url": "https://www.newham.gov.uk/parking-permits/apply-visitor-parking-permit"
     }
    ],
+   "suspension": true,
    "confidence": "high",
    "checked": "2026-12-10",
    "source": "newham.gov.uk"
@@ -1246,6 +1271,7 @@
      "url": "https://www.redbridge.gov.uk/parking/suspend-a-parking-bay/"
     }
    ],
+   "suspension": true,
    "confidence": "high",
    "checked": "2026-12-10",
    "source": "redbridge.gov.uk"
@@ -1301,6 +1327,7 @@
      "url": "https://www.richmond.gov.uk/services/parking/parking_permits/where_to_park"
     }
    ],
+   "suspension": true,
    "confidence": "high",
    "checked": "2026-12-10",
    "source": "richmond.gov.uk"
@@ -1351,6 +1378,7 @@
      "url": "https://www.southwark.gov.uk/parking-streets-and-transport/parking/parking-permits/visitors-parking-permits/virtual-parking"
     }
    ],
+   "suspension": true,
    "confidence": "low",
    "checked": "2026-12-10",
    "source": "southwark.gov.uk"
@@ -1401,6 +1429,7 @@
      "url": "https://www.sutton.gov.uk/w/types-of-parking-permits"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "sutton.gov.uk"
@@ -1461,6 +1490,7 @@
      "url": "https://www.towerhamlets.gov.uk/lgnl/transport_and_streets/Parking/parking_permits/Visitor_vouchers.aspx"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "towerhamlets.gov.uk"
@@ -1516,6 +1546,7 @@
      "url": "https://portal.walthamforest.gov.uk/service/Parking_Suspension"
     }
    ],
+   "suspension": true,
    "confidence": "high",
    "checked": "2026-12-10",
    "source": "walthamforest.gov.uk"
@@ -1571,6 +1602,7 @@
      "url": "https://www.wandsworth.gov.uk/parking/parking-zones/find-parking-zones/"
     }
    ],
+   "suspension": true,
    "confidence": "medium",
    "checked": "2026-12-10",
    "source": "wandsworth.gov.uk"
@@ -1621,6 +1653,7 @@
      "url": "https://www.westminster.gov.uk/parking/trade-parking-businesses/loading-and-unloading"
     }
    ],
+   "suspension": true,
    "confidence": "high",
    "checked": "2026-12-10",
    "source": "westminster.gov.uk"
